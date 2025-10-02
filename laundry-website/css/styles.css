@@ -1,0 +1,328 @@
+/* Reset some default styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f0f4f9;
+    color: #222; /* darker text for readability */
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+#background {
+    background-image: url("./pngwing.com.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* parallax feel */
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #3437ec, #4e54c8);
+    color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin-left: 20px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+nav {
+    float: right;
+    margin-right: 20px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #ffeb3b; /* gold accent */
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #0077cc, #005fa3);
+    color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+    box-shadow: inset 0 0 100px rgba(0,0,0,0.25);
+}
+
+.hero h2 {
+    font-size: 2.7rem;
+    margin-bottom: 15px;
+    color: #ffeb3b; /* yellow headline */
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: #e0e0e0;
+}
+
+.btn-primary {
+    background-color: #ff5722; /* orange */
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e64a19;
+}
+
+/* SERVICES */
+.services {
+    background-color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    margin-bottom: 20px;
+    color: #0077cc;
+}
+
+.services ul {
+    list-style: none;
+    padding: 0;
+}
+
+.services ul li {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #444;
+}
+
+/* FORM */
+.request-form {
+    background-color: white;
+    padding: 40px 20px;
+}
+
+.request-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #3437ec;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #444;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 1rem;
+    background: #f9f9f9;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #0077cc;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,119,204,0.3);
+}
+
+form select[multiple] {
+    height: 100px;
+}
+
+fieldset {
+    border: 1px solid #bbb;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    background: #f9f9f9;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #3437ec;
+    font-size: 1.1rem;
+}
+
+.cloth-types {
+    margin-bottom: 10px;
+}
+
+.cloth-types input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.cloth-types label {
+    display: inline-block;
+    margin-right: 15px;
+    margin-bottom: 5px;
+}
+
+.form-message {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* CONTACT */
+.contact {
+    background: linear-gradient(90deg, #0077cc, #005fa3);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+    color: #ffeb3b;
+}
+
+.whatsapp-form {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.whatsapp-form h3 {
+    color: #3437ec;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.whatsapp-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 1rem;
+    background: #f9f9f9;
+}
+
+.whatsapp-form input:focus {
+    border-color: #0077cc;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,119,204,0.3);
+}
+
+/* FOOTER */
+footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 0.9rem;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px 0;
+    }
+
+    header {
+        padding: 15px 0;
+    }
+
+    header h1 {
+        margin-left: 10px;
+        font-size: 1.5rem;
+    }
+
+    nav {
+        float: none;
+        text-align: center;
+        margin: 10px 0 0 0;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h2 {
+        font-size: 1.9rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .services, .request-form, .contact {
+        padding: 30px 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .btn-primary {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    form input[type="text"],
+    form input[type="email"],
+    form input[type="tel"],
+    form input[type="date"],
+    form select,
+    form textarea {
+        padding: 8px;
+        font-size: 0.9rem;
+    }
+}
